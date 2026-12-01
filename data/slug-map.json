@@ -12,6 +12,10 @@
       "slug": "orchestration-tax-attention-bottleneck",
       "driveId": "1-BQP5tlTxXG5XwvymrF2maIg4D-LghR-"
     },
+    "1 - AI/00 - 实践分享/当智能体接手工作：如何保持批判性思维.md": {
+      "slug": "keep-critical-thinking-agents",
+      "driveId": "1he_K-8vs9EVpIu5odrmCy4NJ2_7JtGQC"
+    },
     "1 - AI/00 - 实践分享/如何变得更有雄心：写给与模型共事的人.md": {
       "slug": "be-more-ambitious-with-models",
       "driveId": "1eFCP4n-MsjwZdbXHzvrI9PUKmeVBMeMa"
@@ -56,6 +60,10 @@
       "slug": "design-principles-ai-apps",
       "driveId": "1Z4SGpSKI1PNucylXHzper0dLGoK2Qka-"
     },
+    "1 - AI/00 - 实践分享/AI 是如何操作电脑和浏览器的？.md": {
+      "slug": "ai-operate-computer-browser",
+      "driveId": "186yEANK3YQCpJjnSDv92Gm66EwFa1id9"
+    },
     "1 - AI/00 - 实践分享/Anthropic 如何用 Claude 实现自助式数据分析.md": {
       "slug": "anthropic-self-service-data-analysis",
       "driveId": "1LhYM4Omnhucsb_6J3AK81AXPQd4v9Pl8"
@@ -80,6 +88,10 @@
       "slug": "raycast-2-rewrite-architecture",
       "driveId": "19CCLZoxmlU-3XiKxQISlSm4r-Zdyk-7p"
     },
+    "1 - AI/00 - 原文存档/Agent State Machines - Building Deterministic Scaffolding for Agents.md": {
+      "slug": "agent-state-machines-deterministic-scaffolding",
+      "driveId": "1Gy4wbTxFzgeU2vMpTcS-g5Yl81SxZoPe"
+    },
     "1 - AI/00 - 原文存档/Automate Anything with Grok Bot.md": {
       "slug": "automate-anything-grok-bot",
       "driveId": "1BFvWd4mlkCjFPSy9pqExcHpsm2t4y-_4"
@@ -95,6 +107,10 @@
     "1 - AI/00 - 原文存档/Building always-on agents.md": {
       "slug": "building-always-on-agents",
       "driveId": "10qjvwLOiTVrlaukl1yRnd47CtIalrO8B"
+    },
+    "1 - AI/00 - 原文存档/Critical thinking when agents do the work.md": {
+      "slug": "critical-thinking-agents-work",
+      "driveId": "1q4ajo3pful_ix6LQIcQiDQvwDgBLePXB"
     },
     "1 - AI/00 - 原文存档/Five Strands of Diagnostics, Observability, and Debugging.md": {
       "slug": "five-strands-diagnostics-observability",
@@ -255,6 +271,10 @@
     "1 - AI/00 - Agent/智能体与应用之间缺失的一环：Headless 工具.md": {
       "slug": "headless-tools-missing-link",
       "driveId": "1u1Q1ZTaN5F5X4SfPOlEyNjbMVLO1uBOE"
+    },
+    "1 - AI/00 - Agent/智能体状态机：为 AI 智能体搭建确定性脚手架.md": {
+      "slug": "agent-state-machine-scaffolding",
+      "driveId": "15K8cXnpJqMU3kmgNYM5HFxOpeXKjF1Jg"
     },
     "1 - AI/00 - Agent/自动上下文压缩：突破长任务的上下文上限.md": {
       "slug": "automatic-context-compression",
