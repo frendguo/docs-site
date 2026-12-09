@@ -16,6 +16,10 @@
       "slug": "keep-critical-thinking-agents",
       "driveId": "1he_K-8vs9EVpIu5odrmCy4NJ2_7JtGQC"
     },
+    "1 - AI/00 - 实践分享/你的雄心，才是智能体的瓶颈.md": {
+      "slug": "ambition-agent-bottleneck-cn",
+      "driveId": "1_CiBlqy18a4P4X6QMSIl1OKU9xERgb4v"
+    },
     "1 - AI/00 - 实践分享/如何变得更有雄心：写给与模型共事的人.md": {
       "slug": "be-more-ambitious-with-models",
       "driveId": "1eFCP4n-MsjwZdbXHzvrI9PUKmeVBMeMa"
@@ -52,6 +56,10 @@
       "slug": "manus-ai-native-org-transformation",
       "driveId": "1tvhcqWSeAnXL1tHbqMrpNnnkNru2wMMW"
     },
+    "1 - AI/00 - 实践分享/用不用智能体，好文章的标准都一样.md": {
+      "slug": "good-writing-standard-agent",
+      "driveId": "1f-uCKO2xjK0SdGdJF38WXSoKsDylvnwq"
+    },
     "1 - AI/00 - 实践分享/运营一个 AI 原生的工程团队.md": {
       "slug": "running-ai-native-engineering-team",
       "driveId": "1FTZarCE-YyrnxiNpjl5iM6V68mQvDf8-"
@@ -59,6 +67,10 @@
     "1 - AI/00 - 实践分享/在 AI 应用开发中运用专业设计原则.md": {
       "slug": "design-principles-ai-apps",
       "driveId": "1Z4SGpSKI1PNucylXHzper0dLGoK2Qka-"
+    },
+    "1 - AI/00 - 实践分享/AI 如何改变 Anthropic 内部的工作方式.md": {
+      "slug": "ai-changing-anthropic-work",
+      "driveId": "1c3Ce6ogkUD7_MftTo208zqkvRN-pUJZW"
     },
     "1 - AI/00 - 实践分享/AI 是如何操作电脑和浏览器的？.md": {
       "slug": "ai-operate-computer-browser",
@@ -116,6 +128,14 @@
       "slug": "five-strands-diagnostics-observability",
       "driveId": "1UBoefZgkZ_zVjQBbvDGcZGIhXEMLwJnE"
     },
+    "1 - AI/00 - 原文存档/Good writing, with or without an agent.md": {
+      "slug": "good-writing-with-agent",
+      "driveId": "1lgqW-VmNxIUJDZY3Uyvykxxgw964f9kt"
+    },
+    "1 - AI/00 - 原文存档/How AI is transforming work at Anthropic.md": {
+      "slug": "ai-transforming-work-anthropic",
+      "driveId": "13QzhsPBs5DP39LyE1N01dGIW_L8nMabs"
+    },
     "1 - AI/00 - 原文存档/How the Claude Code team does code review.md": {
       "slug": "team-code-review",
       "driveId": "1x99g1Ua_AItczwzFuttATruweGOUWnn7"
@@ -131,6 +151,10 @@
     "1 - AI/00 - 原文存档/How to be more ambitious - A tutorial for humans with models.md": {
       "slug": "be-more-ambitious-tutorial",
       "driveId": "1j-M9GMEDOqaSkB0ilMbZXd8zOsOUSwl6"
+    },
+    "1 - AI/00 - 原文存档/How to get dangerously good with AI agents.md": {
+      "slug": "dangerously-good-ai-agents",
+      "driveId": "1J513cX1UXithelvxDNMwjeo7wzAupqVL"
     },
     "1 - AI/00 - 原文存档/How Uber Evals 1 Million Agent Skill Invocations a Month.md": {
       "slug": "uber-agent-skill-evals-month",
@@ -163,6 +187,18 @@
     "1 - AI/00 - 原文存档/Tool search with embeddings.md": {
       "slug": "tool-search-embeddings",
       "driveId": "16cXc2FWlDryP8V5qpkgxqKvykJ1jHcPZ"
+    },
+    "1 - AI/00 - 原文存档/Unhobbling agent harnesses.md": {
+      "slug": "unhobbling-agent-harnesses",
+      "driveId": "1KkUH_AP4w-xd1AfnVW5ET_o02ePn_keK"
+    },
+    "1 - AI/00 - 原文存档/Your Ambition is your Agent's Bottleneck.md": {
+      "slug": "ambition-agent-bottleneck",
+      "driveId": "1iFVjiSxOU3JlW_vIl2eipDv-lVvPOKHy"
+    },
+    "1 - AI/00 - Agent/把 AI 智能体用到出神入化：七步搭建体系.md": {
+      "slug": "seven-step-agent-system",
+      "driveId": "16VFL-nsHr9z_SjRZPR7pYy67HuG-iBao"
     },
     "1 - AI/00 - Agent/不碰模型与提示词，让编程智能体更聪明.md": {
       "slug": "smarter-coding-agents-no-prompts",
@@ -227,6 +263,10 @@
     "1 - AI/00 - Agent/为什么你的「AI 优先」战略很可能是错的.md": {
       "slug": "ai-first-strategy-wrong",
       "driveId": "1AHLdiFs4A1AuSRSzstIyZ-zMzEEnCo4x"
+    },
+    "1 - AI/00 - Agent/为智能体 harness 松绑：该加的结构与该拆的结构.md": {
+      "slug": "unhobbling-agent-harness",
+      "driveId": "1aiQYGpmCAth-idWfnlJyiJnYk4GpbwD6"
     },
     "1 - AI/00 - Agent/我们如何用 LangChain 驱动 Lumi.md": {
       "slug": "langchain-lumi-ecommerce-assistant",
