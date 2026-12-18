@@ -136,6 +136,10 @@
       "slug": "ai-transforming-work-anthropic",
       "driveId": "13QzhsPBs5DP39LyE1N01dGIW_L8nMabs"
     },
+    "1 - AI/00 - 原文存档/How I use Claude Code to build apps.md": {
+      "slug": "how-i-use-claude-code-build-apps",
+      "driveId": "1zwMxzXh2geKy-i856c-uz0pB5eFYlXl0"
+    },
     "1 - AI/00 - 原文存档/How the Claude Code team does code review.md": {
       "slug": "team-code-review",
       "driveId": "1x99g1Ua_AItczwzFuttATruweGOUWnn7"
@@ -175,6 +179,10 @@
     "1 - AI/00 - 原文存档/Prompting Claude Opus 5.md": {
       "slug": "prompting-claude-opus-5",
       "driveId": "1VqQ0bSlBmMJI7Qn0u2Jb3sfk80WtFXxw"
+    },
+    "1 - AI/00 - 原文存档/Rethinking Claude Code best practices.md": {
+      "slug": "rethinking-claude-code-best-practices",
+      "driveId": "147M4ZN_ngHFz3jDNBtXF-cVgeRQyTQLz"
     },
     "1 - AI/00 - 原文存档/The components of agent memory.md": {
       "slug": "components-agent-memory",
@@ -388,6 +396,10 @@
       "slug": "per-task-custom-harness",
       "driveId": "1uxxL7A-Cx6GmuStvQRV40EUN5PrlMD4h"
     },
+    "1 - AI/00 - ClaudeCode 实践/我如何用 Claude Code 构建应用.md": {
+      "slug": "building-apps-with-claude-code",
+      "driveId": "1mXWGP-_OgEIr1neqGi0st7Y9hpA6xLGI"
+    },
     "1 - AI/00 - ClaudeCode 实践/用动态工作流大规模编排子智能体.md": {
       "slug": "dynamic-workflow-subagents",
       "driveId": "1_Y3Nx5_Ib5RSJRZ74rYcNi__I5gh4bWl"
@@ -395,6 +407,10 @@
     "1 - AI/00 - ClaudeCode 实践/用了 3 个月 Claude Code，这 9 条最佳实践让我少走了无数弯路.md": {
       "slug": "9-best-practices-3-months",
       "driveId": "10DgyveZ0lK2h2BTJ8yy3zX8a-Iweojo0"
+    },
+    "1 - AI/00 - ClaudeCode 实践/重新思考 Claude Code 最佳实践：从提示词到环境配置.md": {
+      "slug": "rethinking-best-practices",
+      "driveId": "1BRVUYlTY5ZO0Ua5PMp8Os7s3plmwb2Mv"
     },
     "1 - AI/00 - ClaudeCode 实践/Claude 5 模型的上下文工程新规则.md": {
       "slug": "claude-5-context-engineering",
